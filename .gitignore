@@ -1,0 +1,29 @@
+/target
+**/target
+
+# Local test fixtures / private configs
+/dummy
+*.bak
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Local screenshots (dev evidence, not part of the repo)
+screenshot.png
+shot_*.png
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
